@@ -1,10 +1,8 @@
-from langchain_core.messages import HumanMessage
-from agents.job_search_agent import agent
+from agents.e_commerce_agent import run_agent
+
 
 def main():
-    result = agent.invoke({
-        "messages": HumanMessage(content="Search for open Backend Developer intern roles at Big Companies.")
-    })
+    result = run_agent("What is the price of a smartphone after applying a gold discount")
     print(result)
 
 if __name__ == "__main__":

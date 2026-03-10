@@ -2,10 +2,12 @@
 name = "langchain-ai"
 version = "0.1.0"
 description = "Add your description here"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
-    "black>=25.11.0",
-    "isort>=6.1.0",
     "langchain>=0.3.27",
-    "langchain-google-genai>=2.1.12"
+    "langchain-google-genai>=2.1.12",
+    "langchain-ollama>=1.0.1",
+    "langchain-tavily==0.2.17",
+    "pydantic==2.12.5",
+    "tavily==1.1.0",
 ]
